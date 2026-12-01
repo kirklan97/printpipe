@@ -1,0 +1,1853 @@
+{
+ "_comment": "SYNTHETIC demo data, not real Etsy numbers. Format reference for --market-json.",
+ "cable organizer": {
+  "count": 2400,
+  "listings": [
+   {
+    "price": 14.0,
+    "views": 1800,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 14.5,
+    "views": 1820,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 15.0,
+    "views": 1840,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 15.5,
+    "views": 1860,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 16.0,
+    "views": 1880,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 16.5,
+    "views": 1900,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 17.0,
+    "views": 1920,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 17.5,
+    "views": 1940,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 18.0,
+    "views": 1960,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 18.5,
+    "views": 1980,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 19.0,
+    "views": 2000,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 19.5,
+    "views": 2020,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 20.0,
+    "views": 2040,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 20.5,
+    "views": 2060,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 21.0,
+    "views": 2080,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 21.5,
+    "views": 2100,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 22.0,
+    "views": 2120,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 22.5,
+    "views": 2140,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 23.0,
+    "views": 2160,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 23.5,
+    "views": 2180,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 24.0,
+    "views": 2200,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 24.5,
+    "views": 2220,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 25.0,
+    "views": 2240,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 25.5,
+    "views": 2260,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 26.0,
+    "views": 2280,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 26.5,
+    "views": 2300,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 27.0,
+    "views": 2320,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 27.5,
+    "views": 2340,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 28.0,
+    "views": 2360,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 28.5,
+    "views": 2380,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   }
+  ]
+ },
+ "plant pot with drainage": {
+  "count": 5200,
+  "listings": [
+   {
+    "price": 18.0,
+    "views": 4200,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 18.5,
+    "views": 4220,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 19.0,
+    "views": 4240,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 19.5,
+    "views": 4260,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 20.0,
+    "views": 4280,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 20.5,
+    "views": 4300,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 21.0,
+    "views": 4320,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 21.5,
+    "views": 4340,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 22.0,
+    "views": 4360,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 22.5,
+    "views": 4380,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 23.0,
+    "views": 4400,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 23.5,
+    "views": 4420,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 24.0,
+    "views": 4440,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 24.5,
+    "views": 4460,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 25.0,
+    "views": 4480,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 25.5,
+    "views": 4500,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 26.0,
+    "views": 4520,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 26.5,
+    "views": 4540,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 27.0,
+    "views": 4560,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 27.5,
+    "views": 4580,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 28.0,
+    "views": 4600,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 28.5,
+    "views": 4620,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 29.0,
+    "views": 4640,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 29.5,
+    "views": 4660,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 30.0,
+    "views": 4680,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 30.5,
+    "views": 4700,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 31.0,
+    "views": 4720,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 31.5,
+    "views": 4740,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 32.0,
+    "views": 4760,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 32.5,
+    "views": 4780,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   }
+  ]
+ },
+ "phone stand": {
+  "count": 31000,
+  "listings": [
+   {
+    "price": 12.0,
+    "views": 900,
+    "favorers": 30,
+    "created_ts": 1716892926.04427
+   },
+   {
+    "price": 12.5,
+    "views": 920,
+    "favorers": 30,
+    "created_ts": 1714262910.04427
+   },
+   {
+    "price": 13.0,
+    "views": 940,
+    "favorers": 30,
+    "created_ts": 1711632894.04427
+   },
+   {
+    "price": 13.5,
+    "views": 960,
+    "favorers": 30,
+    "created_ts": 1709002878.04427
+   },
+   {
+    "price": 14.0,
+    "views": 980,
+    "favorers": 30,
+    "created_ts": 1706372862.04427
+   },
+   {
+    "price": 14.5,
+    "views": 1000,
+    "favorers": 30,
+    "created_ts": 1703742846.04427
+   },
+   {
+    "price": 15.0,
+    "views": 1020,
+    "favorers": 30,
+    "created_ts": 1716892926.04427
+   },
+   {
+    "price": 15.5,
+    "views": 1040,
+    "favorers": 30,
+    "created_ts": 1714262910.04427
+   },
+   {
+    "price": 16.0,
+    "views": 1060,
+    "favorers": 30,
+    "created_ts": 1711632894.04427
+   },
+   {
+    "price": 16.5,
+    "views": 1080,
+    "favorers": 30,
+    "created_ts": 1709002878.04427
+   },
+   {
+    "price": 17.0,
+    "views": 1100,
+    "favorers": 30,
+    "created_ts": 1706372862.04427
+   },
+   {
+    "price": 17.5,
+    "views": 1120,
+    "favorers": 30,
+    "created_ts": 1703742846.04427
+   },
+   {
+    "price": 18.0,
+    "views": 1140,
+    "favorers": 30,
+    "created_ts": 1716892926.04427
+   },
+   {
+    "price": 18.5,
+    "views": 1160,
+    "favorers": 30,
+    "created_ts": 1714262910.04427
+   },
+   {
+    "price": 19.0,
+    "views": 1180,
+    "favorers": 30,
+    "created_ts": 1711632894.04427
+   },
+   {
+    "price": 19.5,
+    "views": 1200,
+    "favorers": 30,
+    "created_ts": 1709002878.04427
+   },
+   {
+    "price": 20.0,
+    "views": 1220,
+    "favorers": 30,
+    "created_ts": 1706372862.04427
+   },
+   {
+    "price": 20.5,
+    "views": 1240,
+    "favorers": 30,
+    "created_ts": 1703742846.04427
+   },
+   {
+    "price": 21.0,
+    "views": 1260,
+    "favorers": 30,
+    "created_ts": 1716892926.04427
+   },
+   {
+    "price": 21.5,
+    "views": 1280,
+    "favorers": 30,
+    "created_ts": 1714262910.04427
+   },
+   {
+    "price": 22.0,
+    "views": 1300,
+    "favorers": 30,
+    "created_ts": 1711632894.04427
+   },
+   {
+    "price": 22.5,
+    "views": 1320,
+    "favorers": 30,
+    "created_ts": 1709002878.04427
+   },
+   {
+    "price": 23.0,
+    "views": 1340,
+    "favorers": 30,
+    "created_ts": 1706372862.04427
+   },
+   {
+    "price": 23.5,
+    "views": 1360,
+    "favorers": 30,
+    "created_ts": 1703742846.04427
+   },
+   {
+    "price": 24.0,
+    "views": 1380,
+    "favorers": 30,
+    "created_ts": 1716892926.04427
+   },
+   {
+    "price": 24.5,
+    "views": 1400,
+    "favorers": 30,
+    "created_ts": 1714262910.04427
+   },
+   {
+    "price": 25.0,
+    "views": 1420,
+    "favorers": 30,
+    "created_ts": 1711632894.04427
+   },
+   {
+    "price": 25.5,
+    "views": 1440,
+    "favorers": 30,
+    "created_ts": 1709002878.04427
+   },
+   {
+    "price": 26.0,
+    "views": 1460,
+    "favorers": 30,
+    "created_ts": 1706372862.04427
+   },
+   {
+    "price": 26.5,
+    "views": 1480,
+    "favorers": 30,
+    "created_ts": 1703742846.04427
+   }
+  ]
+ },
+ "desk organizer": {
+  "count": 9800,
+  "listings": [
+   {
+    "price": 22.0,
+    "views": 2500,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 22.5,
+    "views": 2520,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 23.0,
+    "views": 2540,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 23.5,
+    "views": 2560,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 24.0,
+    "views": 2580,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 24.5,
+    "views": 2600,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 25.0,
+    "views": 2620,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 25.5,
+    "views": 2640,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 26.0,
+    "views": 2660,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 26.5,
+    "views": 2680,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 27.0,
+    "views": 2700,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 27.5,
+    "views": 2720,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 28.0,
+    "views": 2740,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 28.5,
+    "views": 2760,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 29.0,
+    "views": 2780,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 29.5,
+    "views": 2800,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 30.0,
+    "views": 2820,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 30.5,
+    "views": 2840,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 31.0,
+    "views": 2860,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 31.5,
+    "views": 2880,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 32.0,
+    "views": 2900,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 32.5,
+    "views": 2920,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 33.0,
+    "views": 2940,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 33.5,
+    "views": 2960,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 34.0,
+    "views": 2980,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 34.5,
+    "views": 3000,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 35.0,
+    "views": 3020,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 35.5,
+    "views": 3040,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 36.0,
+    "views": 3060,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 36.5,
+    "views": 3080,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   }
+  ]
+ },
+ "headphone hook": {
+  "count": 1300,
+  "listings": [
+   {
+    "price": 13.0,
+    "views": 1500,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 13.5,
+    "views": 1520,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 14.0,
+    "views": 1540,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 14.5,
+    "views": 1560,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 15.0,
+    "views": 1580,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 15.5,
+    "views": 1600,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 16.0,
+    "views": 1620,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 16.5,
+    "views": 1640,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 17.0,
+    "views": 1660,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 17.5,
+    "views": 1680,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 18.0,
+    "views": 1700,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 18.5,
+    "views": 1720,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 19.0,
+    "views": 1740,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 19.5,
+    "views": 1760,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 20.0,
+    "views": 1780,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 20.5,
+    "views": 1800,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 21.0,
+    "views": 1820,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 21.5,
+    "views": 1840,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 22.0,
+    "views": 1860,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 22.5,
+    "views": 1880,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 23.0,
+    "views": 1900,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 23.5,
+    "views": 1920,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 24.0,
+    "views": 1940,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 24.5,
+    "views": 1960,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 25.0,
+    "views": 1980,
+    "favorers": 30,
+    "created_ts": 1748453118.04427
+   },
+   {
+    "price": 25.5,
+    "views": 2000,
+    "favorers": 30,
+    "created_ts": 1745823102.04427
+   },
+   {
+    "price": 26.0,
+    "views": 2020,
+    "favorers": 30,
+    "created_ts": 1743193086.04427
+   },
+   {
+    "price": 26.5,
+    "views": 2040,
+    "favorers": 30,
+    "created_ts": 1740563070.04427
+   },
+   {
+    "price": 27.0,
+    "views": 2060,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 27.5,
+    "views": 2080,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   }
+  ]
+ },
+ "drawer divider": {
+  "count": 700,
+  "listings": [
+   {
+    "price": 16.0,
+    "views": 2100,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 16.5,
+    "views": 2120,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 17.0,
+    "views": 2140,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 17.5,
+    "views": 2160,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 18.0,
+    "views": 2180,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 18.5,
+    "views": 2200,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 19.0,
+    "views": 2220,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 19.5,
+    "views": 2240,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 20.0,
+    "views": 2260,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 20.5,
+    "views": 2280,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 21.0,
+    "views": 2300,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 21.5,
+    "views": 2320,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 22.0,
+    "views": 2340,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 22.5,
+    "views": 2360,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 23.0,
+    "views": 2380,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 23.5,
+    "views": 2400,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 24.0,
+    "views": 2420,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 24.5,
+    "views": 2440,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 25.0,
+    "views": 2460,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 25.5,
+    "views": 2480,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 26.0,
+    "views": 2500,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 26.5,
+    "views": 2520,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 27.0,
+    "views": 2540,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 27.5,
+    "views": 2560,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   },
+   {
+    "price": 28.0,
+    "views": 2580,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 28.5,
+    "views": 2600,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 29.0,
+    "views": 2620,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 29.5,
+    "views": 2640,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 30.0,
+    "views": 2660,
+    "favorers": 30,
+    "created_ts": 1753713150.04427
+   },
+   {
+    "price": 30.5,
+    "views": 2680,
+    "favorers": 30,
+    "created_ts": 1751083134.04427
+   }
+  ]
+ },
+ "cookie cutter set": {
+  "count": 14000,
+  "listings": [
+   {
+    "price": 11.0,
+    "views": 3000,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 11.5,
+    "views": 3020,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 12.0,
+    "views": 3040,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 12.5,
+    "views": 3060,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 13.0,
+    "views": 3080,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 13.5,
+    "views": 3100,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 14.0,
+    "views": 3120,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 14.5,
+    "views": 3140,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 15.0,
+    "views": 3160,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 15.5,
+    "views": 3180,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 16.0,
+    "views": 3200,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 16.5,
+    "views": 3220,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 17.0,
+    "views": 3240,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 17.5,
+    "views": 3260,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 18.0,
+    "views": 3280,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 18.5,
+    "views": 3300,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 19.0,
+    "views": 3320,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 19.5,
+    "views": 3340,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 20.0,
+    "views": 3360,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 20.5,
+    "views": 3380,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 21.0,
+    "views": 3400,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 21.5,
+    "views": 3420,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 22.0,
+    "views": 3440,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 22.5,
+    "views": 3460,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   },
+   {
+    "price": 23.0,
+    "views": 3480,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 23.5,
+    "views": 3500,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 24.0,
+    "views": 3520,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 24.5,
+    "views": 3540,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 25.0,
+    "views": 3560,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 25.5,
+    "views": 3580,
+    "favorers": 30,
+    "created_ts": 1756343166.04427
+   }
+  ]
+ },
+ "wall hook": {
+  "count": 6000,
+  "listings": [
+   {
+    "price": 6.0,
+    "views": 800,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 6.5,
+    "views": 820,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 7.0,
+    "views": 840,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 7.5,
+    "views": 860,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   },
+   {
+    "price": 8.0,
+    "views": 880,
+    "favorers": 30,
+    "created_ts": 1722152958.04427
+   },
+   {
+    "price": 8.5,
+    "views": 900,
+    "favorers": 30,
+    "created_ts": 1719522942.04427
+   },
+   {
+    "price": 9.0,
+    "views": 920,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 9.5,
+    "views": 940,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 10.0,
+    "views": 960,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 10.5,
+    "views": 980,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   },
+   {
+    "price": 11.0,
+    "views": 1000,
+    "favorers": 30,
+    "created_ts": 1722152958.04427
+   },
+   {
+    "price": 11.5,
+    "views": 1020,
+    "favorers": 30,
+    "created_ts": 1719522942.04427
+   },
+   {
+    "price": 12.0,
+    "views": 1040,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 12.5,
+    "views": 1060,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 13.0,
+    "views": 1080,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 13.5,
+    "views": 1100,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   },
+   {
+    "price": 14.0,
+    "views": 1120,
+    "favorers": 30,
+    "created_ts": 1722152958.04427
+   },
+   {
+    "price": 14.5,
+    "views": 1140,
+    "favorers": 30,
+    "created_ts": 1719522942.04427
+   },
+   {
+    "price": 15.0,
+    "views": 1160,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 15.5,
+    "views": 1180,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 16.0,
+    "views": 1200,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 16.5,
+    "views": 1220,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   },
+   {
+    "price": 17.0,
+    "views": 1240,
+    "favorers": 30,
+    "created_ts": 1722152958.04427
+   },
+   {
+    "price": 17.5,
+    "views": 1260,
+    "favorers": 30,
+    "created_ts": 1719522942.04427
+   },
+   {
+    "price": 18.0,
+    "views": 1280,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 18.5,
+    "views": 1300,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 19.0,
+    "views": 1320,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 19.5,
+    "views": 1340,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   },
+   {
+    "price": 20.0,
+    "views": 1360,
+    "favorers": 30,
+    "created_ts": 1722152958.04427
+   },
+   {
+    "price": 20.5,
+    "views": 1380,
+    "favorers": 30,
+    "created_ts": 1719522942.04427
+   }
+  ]
+ },
+ "gridfinity bin": {
+  "count": 900,
+  "listings": [
+   {
+    "price": 15.0,
+    "views": 3300,
+    "favorers": 30,
+    "created_ts": 1772123262.04427
+   },
+   {
+    "price": 15.5,
+    "views": 3320,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 16.0,
+    "views": 3340,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 16.5,
+    "views": 3360,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 17.0,
+    "views": 3380,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 17.5,
+    "views": 3400,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 18.0,
+    "views": 3420,
+    "favorers": 30,
+    "created_ts": 1772123262.04427
+   },
+   {
+    "price": 18.5,
+    "views": 3440,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 19.0,
+    "views": 3460,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 19.5,
+    "views": 3480,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 20.0,
+    "views": 3500,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 20.5,
+    "views": 3520,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 21.0,
+    "views": 3540,
+    "favorers": 30,
+    "created_ts": 1772123262.04427
+   },
+   {
+    "price": 21.5,
+    "views": 3560,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 22.0,
+    "views": 3580,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 22.5,
+    "views": 3600,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 23.0,
+    "views": 3620,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 23.5,
+    "views": 3640,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 24.0,
+    "views": 3660,
+    "favorers": 30,
+    "created_ts": 1772123262.04427
+   },
+   {
+    "price": 24.5,
+    "views": 3680,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 25.0,
+    "views": 3700,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 25.5,
+    "views": 3720,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 26.0,
+    "views": 3740,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 26.5,
+    "views": 3760,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   },
+   {
+    "price": 27.0,
+    "views": 3780,
+    "favorers": 30,
+    "created_ts": 1772123262.04427
+   },
+   {
+    "price": 27.5,
+    "views": 3800,
+    "favorers": 30,
+    "created_ts": 1769493246.04427
+   },
+   {
+    "price": 28.0,
+    "views": 3820,
+    "favorers": 30,
+    "created_ts": 1766863230.04427
+   },
+   {
+    "price": 28.5,
+    "views": 3840,
+    "favorers": 30,
+    "created_ts": 1764233214.04427
+   },
+   {
+    "price": 29.0,
+    "views": 3860,
+    "favorers": 30,
+    "created_ts": 1761603198.04427
+   },
+   {
+    "price": 29.5,
+    "views": 3880,
+    "favorers": 30,
+    "created_ts": 1758973182.04427
+   }
+  ]
+ },
+ "spice rack": {
+  "count": 2600,
+  "listings": [
+   {
+    "price": 24.0,
+    "views": 1600,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 24.5,
+    "views": 1620,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 25.0,
+    "views": 1640,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 25.5,
+    "views": 1660,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 26.0,
+    "views": 1680,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 26.5,
+    "views": 1700,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   },
+   {
+    "price": 27.0,
+    "views": 1720,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 27.5,
+    "views": 1740,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 28.0,
+    "views": 1760,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 28.5,
+    "views": 1780,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 29.0,
+    "views": 1800,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 29.5,
+    "views": 1820,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   },
+   {
+    "price": 30.0,
+    "views": 1840,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 30.5,
+    "views": 1860,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 31.0,
+    "views": 1880,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 31.5,
+    "views": 1900,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 32.0,
+    "views": 1920,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 32.5,
+    "views": 1940,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   },
+   {
+    "price": 33.0,
+    "views": 1960,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 33.5,
+    "views": 1980,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 34.0,
+    "views": 2000,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 34.5,
+    "views": 2020,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 35.0,
+    "views": 2040,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 35.5,
+    "views": 2060,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   },
+   {
+    "price": 36.0,
+    "views": 2080,
+    "favorers": 30,
+    "created_ts": 1737933054.04427
+   },
+   {
+    "price": 36.5,
+    "views": 2100,
+    "favorers": 30,
+    "created_ts": 1735303038.04427
+   },
+   {
+    "price": 37.0,
+    "views": 2120,
+    "favorers": 30,
+    "created_ts": 1732673022.04427
+   },
+   {
+    "price": 37.5,
+    "views": 2140,
+    "favorers": 30,
+    "created_ts": 1730043006.04427
+   },
+   {
+    "price": 38.0,
+    "views": 2160,
+    "favorers": 30,
+    "created_ts": 1727412990.04427
+   },
+   {
+    "price": 38.5,
+    "views": 2180,
+    "favorers": 30,
+    "created_ts": 1724782974.04427
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+# printpipe configuration. All money in USD.
+# Fee and price numbers below are starting estimates: VERIFY against current
+# platform fee pages and your real receipts before trusting a GO verdict.
+
+[shop]
+target_margin = 0.35               # net margin target after all costs and fees (fraction of price)
+min_profit_per_printer_hour = 3.00 # print-to-order: your printer time is the scarce resource
+min_opportunity_score = 1.0        # demand relative to competition (see economics.py)
+labor_rate_per_hour = 15.0         # your time for cleanup, packing, and shipping
+default_failure_rate = 0.08        # fraction of prints that fail and must be redone
+default_packaging_cost = 0.75
+default_postprocess_minutes = 5
+
+[energy]
+kwh_price = 0.15
+
+# $ per kg of filament. Update with your actual spool prices.
+[filament]
+PLA = 18.0
+"PLA+" = 20.0
+PETG = 20.0
+ABS = 22.0
+ASA = 26.0
+TPU = 32.0
+
+# Machine wear = purchase_price / lifetime_hours + maintenance_per_hour
+[printers.bambu_x1c]
+avg_power_w = 140
+purchase_price = 1200
+lifetime_hours = 6000
+maintenance_per_hour = 0.10
+
+[printers.creality]
+avg_power_w = 120
+purchase_price = 350
+lifetime_hours = 4000
+maintenance_per_hour = 0.08
+
+# Channel fee = pct * price + fixed (per order). Shipping handled separately.
+[channels.own_site]
+pct = 0.029
+fixed = 0.30
+note = "Stripe card processing. Add platform subscription share if using Shopify."
+
+[channels.etsy]
+pct = 0.095
+fixed = 0.45
+note = "6.5% transaction + ~3% payment processing + $0.20 listing + $0.25 processing. Excludes optional offsite ads."
+
+[channels.amazon]
+pct = 0.15
+fixed = 0.0
+note = "Typical referral fee. Check your category. Excludes monthly seller plan and any FBA fees."
+
+# Trend Scout heuristics. These are estimates, NOT measured sales: Etsy does not
+# expose per-listing sales, so demand is inferred from views. Calibrate against
+# your own results.
+[scout]
+sample_size = 100              # listings pulled per keyword (Etsy max per request is 100)
+conversion_rate = 0.015        # assumed views -> sales rate used to turn views into unit sales
+sample_bias_shrink = 0.5       # top-ranked listings over-represent winners; shrink the median
+min_median_price = 8.0         # skip product types that sell below this (margins too thin for print-to-order)
+min_opportunity_to_add = 0.25  # do not add hopeless ideas to the queue
+min_listings_for_estimate = 5  # sample too small to estimate demand
+seasonal_ratio_threshold = 1.6 # peak month / average month above this => seasonal
