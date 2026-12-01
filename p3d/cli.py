@@ -20,6 +20,7 @@ def _inputs_from_args(a) -> Inputs:
         competitor_count=a.competitors, failure_rate=a.failure_rate,
         postprocess_minutes=a.postprocess_min, packaging_cost=a.packaging,
         shipping_absorbed=a.shipping_absorbed,
+        monthly_orders=tuple(a.orders),
     )
 
 
@@ -38,6 +39,8 @@ def _add_cost_args(p: argparse.ArgumentParser) -> None:
     p.add_argument("--postprocess-min", type=float)
     p.add_argument("--packaging", type=float)
     p.add_argument("--shipping-absorbed", type=float, default=0.0)
+    p.add_argument("--orders", type=int, nargs="+", default=[5, 10, 20, 30, 50, 100],
+                   help="monthly order volumes for the channel profit table")
 
 
 def build_parser() -> argparse.ArgumentParser:

@@ -69,6 +69,37 @@ class TestEconomics(unittest.TestCase):
             compute(Inputs(filament_g=30, plate_hours=1, failure_rate=1.0), CFG)
 
 
+class TestMonthlyView(unittest.TestCase):
+    def test_monthly_fee_subtracted_and_breakeven_matches_hand_math(self):
+        r = compute(Inputs(filament_g=50, plate_hours=2, failure_rate=0.10, price=18, monthly_orders=(10, 40)), CFG)
+        cogs = r["costs"]["cogs"]
+        shop = CFG["channels"]["shopify"]
+        etsy = CFG["channels"]["etsy"]
+        per_shop = 18 - (18 * shop["pct"] + shop["fixed"]) - cogs
+        per_etsy = 18 - (18 * etsy["pct"] + etsy["fixed"]) - cogs
+        self.assertAlmostEqual(r["monthly"]["profit"]["shopify"][0], 10 * per_shop - 29, delta=0.5)  # cogs is shown rounded
+        self.assertAlmostEqual(r["monthly"]["profit"]["etsy"][1], 40 * per_etsy, delta=0.5)
+        be = next(b for b in r["breakevens"] if b["channel"] == "shopify" and b["beats"] == "etsy")
+        self.assertAlmostEqual(be["above_orders_per_month"], 29 / (per_shop - per_etsy), delta=0.5)
+        # at the break-even volume the two channels earn the same
+        n = 29 / (per_shop - per_etsy)
+        self.assertAlmostEqual(n * per_shop - 29, n * per_etsy, places=6)
+
+    def test_no_breakeven_when_costlier_channel_earns_less_per_order(self):
+        r = compute(Inputs(filament_g=50, plate_hours=2, price=18), CFG)
+        # Amazon Professional has a fee AND a lower per-order profit than Shopify, so it never beats Shopify
+        self.assertFalse(any(b["channel"] == "amazon_professional" and b["beats"] == "shopify" for b in r["breakevens"]))
+
+    def test_amazon_plans_break_even_at_40_units(self):
+        r = compute(Inputs(filament_g=50, plate_hours=2, price=18), CFG)
+        be = next(b for b in r["breakevens"] if b["channel"] == "amazon_professional" and b["beats"] == "amazon_individual")
+        self.assertAlmostEqual(be["above_orders_per_month"], 39.99 / 0.99, delta=0.1)
+
+    def test_no_monthly_table_without_a_price(self):
+        r = compute(Inputs(filament_g=50, plate_hours=2), CFG)
+        self.assertIsNone(r["monthly"])
+
+
 class TestLicenses(unittest.TestCase):
     def test_states(self):
         c = licenses.classify_license

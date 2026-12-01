@@ -33,6 +33,7 @@ class Inputs:
     packaging_cost: float | None = None
     shipping_absorbed: float = 0.0
     listing_setup_minutes: float = 30.0   # one-time: photos, copy, listing
+    monthly_orders: tuple = (5, 10, 20, 30, 50, 100)  # volumes for the monthly profit table
 
 
 def _channel_net(price: float, ch: dict) -> float:
@@ -108,6 +109,22 @@ def compute(inp: Inputs, cfg: dict, license_state: str | None = None) -> dict:
 
     primary = at_price(price, sel) if price is not None else None
 
+    # Monthly view: subscriptions matter at low volume, per-order fees at high volume.
+    monthly, breakevens = None, []
+    if price is not None and not price_basis.startswith("target-margin"):
+        per = {n: price - _channel_net(price, c) - cogs for n, c in cfg["channels"].items()}
+        fee = {n: c.get("monthly_fee", 0.0) for n, c in cfg["channels"].items()}
+        orders = [int(x) for x in inp.monthly_orders]
+        monthly = {"orders": orders,
+                   "profit": {n: [round(k * per[n] - fee[n], 2) for k in orders] for n in per}}
+        for a in per:
+            for b in per:
+                # a costs more per month but earns more per order: it overtakes b above this volume
+                if a != b and fee[a] > fee[b] and per[a] > per[b]:
+                    breakevens.append({"channel": a, "beats": b,
+                                       "above_orders_per_month": round((fee[a] - fee[b]) / (per[a] - per[b]), 1)})
+        breakevens.sort(key=lambda x: (x["channel"], x["above_orders_per_month"]))
+
     opportunity = None
     if inp.est_monthly_demand is not None and inp.competitor_count is not None:
         opportunity = round(inp.est_monthly_demand / max(inp.competitor_count, 1), 3)
@@ -159,6 +176,8 @@ def compute(inp: Inputs, cfg: dict, license_state: str | None = None) -> dict:
         "primary": primary,
         "channels": channels,
         "opportunity_score": opportunity,
+        "monthly": monthly,
+        "breakevens": breakevens,
         "one_time_setup_cost": round(setup_cost, 2),
         "verdict": verdict,
         "reasons": reasons,
@@ -189,12 +208,22 @@ def format_report(res: dict) -> str:
         mp_s = f"${mp:.2f}" if mp else "n/a"
         if a:
             lines.append(
-                f"  {name:<9} price ${a['price']:.2f}  fees ${a['fees']:.2f}  profit ${a['profit']:.2f}  "
+                f"  {name:<24} price ${a['price']:.2f}  fees ${a['fees']:.2f}  profit ${a['profit']:.2f}  "
                 f"margin {a['margin']:.0%}  $/printer-hr {a['profit_per_printer_hour']:.2f}  "
                 f"breakeven {a['breakeven_units']} units  | min price for target margin {mp_s}"
             )
         else:
-            lines.append(f"  {name:<9} min price for target margin {mp_s}")
+            lines.append(f"  {name:<24} min price for target margin {mp_s}")
+    if res.get("monthly"):
+        m = res["monthly"]
+        lines.append("\nMonthly profit by orders/month (after subscription fees, before marketing)")
+        lines.append(f"  {'':<24}" + "".join(f"{n:>8}" for n in m["orders"]))
+        for name, vals in m["profit"].items():
+            lines.append(f"  {name:<24}" + "".join(f"{v:>8.0f}" for v in vals))
+        if res["breakevens"]:
+            lines.append("\nBreak-evens (fees only; ignores traffic and ad costs)")
+            for b in res["breakevens"]:
+                lines.append(f"  {b['channel']} beats {b['beats']} above {b['above_orders_per_month']:.0f} orders/month")
     if res["opportunity_score"] is not None:
         lines.append(f"\nOpportunity score (demand per competitor): {res['opportunity_score']}")
     return "\n".join(lines)

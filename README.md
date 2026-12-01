@@ -55,6 +55,8 @@ python3 -m p3d scout --ideas ideas.txt --trends-dir my_trends --top 10
 - **Demand is inferred, not measured.** Etsy does not publish sales. Estimate = median(views / listing age x `conversion_rate`) x `sample_bias_shrink`. Calibrate these in `config.toml [scout]` against your first real sales.
 - `examples/` data is synthetic, for format reference only.
 
+**Channel comparison:** `p3d calc` now includes subscription fees and prints monthly profit by order volume plus break-evens (for example, Shopify vs Etsy). Channel fees live in `config.toml [channels.*]` with a `monthly_fee`; they were last checked 2026-11-30, so re-verify them. Break-evens ignore traffic and advertising costs, which usually matter more.
+
 Run tests: `python3 -m unittest discover -s tests`
 
 ## How the safeguards are enforced
