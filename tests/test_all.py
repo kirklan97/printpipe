@@ -100,6 +100,39 @@ class TestMonthlyView(unittest.TestCase):
         self.assertIsNone(r["monthly"])
 
 
+class TestChannelPolicy(unittest.TestCase):
+    base = dict(filament_g=40, plate_hours=1.5, price=18, median_competitor_price=18,
+                est_monthly_demand=500, competitor_count=100)
+
+    def test_etsy_rejects_licensed_third_party_models(self):
+        for state in ("COMMERCIAL_OK", "COMMERCIAL_OK_WITH_CONDITIONS"):
+            r = compute(Inputs(**self.base, channel="etsy"), CFG, state)
+            self.assertEqual(r["verdict"], "NO_GO", state)
+            self.assertIn("original design", r["reasons"][0])
+
+    def test_etsy_accepts_own_design(self):
+        r = compute(Inputs(**self.base, channel="etsy"), CFG, "OWN_DESIGN")
+        self.assertEqual(r["verdict"], "GO", r["reasons"])
+
+    def test_own_site_accepts_licensed_model(self):
+        r = compute(Inputs(**self.base, channel="own_site"), CFG, "COMMERCIAL_OK_WITH_CONDITIONS")
+        self.assertEqual(r["verdict"], "GO", r["reasons"])
+
+    def test_etsy_without_license_info_needs_data(self):
+        r = compute(Inputs(**self.base, channel="etsy"), CFG, None)
+        self.assertEqual(r["verdict"], "NEEDS_DATA")
+
+
+class TestRealWorldLicenseWording(unittest.TestCase):
+    def test_makerworld_and_printables_strings(self):
+        c = licenses.classify_license
+        self.assertEqual(c("MakerWorld Exclusive License")[0], licenses.BLOCKED)
+        self.assertEqual(c("Standard Digital File License")[0], licenses.BLOCKED)
+        self.assertEqual(c("This model is not for commercial use")[0], licenses.BLOCKED)
+        self.assertEqual(c("Commercial use of this object is strictly prohibited")[0], licenses.BLOCKED)
+        self.assertEqual(c("")[0], licenses.NEEDS_PERMISSION)  # Printables pages often render no license text
+
+
 class TestLicenses(unittest.TestCase):
     def test_states(self):
         c = licenses.classify_license

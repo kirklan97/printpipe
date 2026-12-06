@@ -130,7 +130,17 @@ def compute(inp: Inputs, cfg: dict, license_state: str | None = None) -> dict:
         opportunity = round(inp.est_monthly_demand / max(inp.competitor_count, 1), 3)
 
     reasons: list[str] = []
-    if license_state is not None and license_state not in ("COMMERCIAL_OK", "COMMERCIAL_OK_WITH_CONDITIONS", "OWN_DESIGN"):
+    chan_cfg = cfg["channels"][inp.channel]
+    if chan_cfg.get("requires_original_design") and license_state != "OWN_DESIGN":
+        if license_state is None:
+            verdict = "NEEDS_DATA"
+            reasons.append(f"{inp.channel} only allows 3D prints of the seller's own original design; "
+                           "pass the model's license state (OWN_DESIGN) to confirm.")
+        else:
+            verdict = "NO_GO"
+            reasons.append(f"{inp.channel} only allows 3D prints of the seller's own original design, even with a "
+                           f"commercial license (license state {license_state}). Use the own-design path, or sell this model on another channel.")
+    elif license_state is not None and license_state not in ("COMMERCIAL_OK", "COMMERCIAL_OK_WITH_CONDITIONS", "OWN_DESIGN"):
         verdict = "NO_GO"
         reasons.append(f"License state {license_state}: cannot sell this STL. Use the own-design path.")
     elif price_basis.startswith("target-margin") or opportunity is None:

@@ -4,3 +4,4 @@ __pycache__/
 .env
 *.key
 my_trends/
+designs/out/

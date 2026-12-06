@@ -63,6 +63,7 @@ fixed = 0.30
 note = "Square Online free plan; Square branding, limited design."
 
 [channels.etsy]
+requires_original_design = true   # Etsy Creativity Standards (updated 2025-06-10): 3D prints must be based on the seller's original design
 monthly_fee = 0.0
 pct = 0.095
 fixed = 0.45

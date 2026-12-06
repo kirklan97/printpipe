@@ -56,6 +56,9 @@ def classify_license(raw: str | None) -> tuple[str, str]:
     if re.search(r"(^|-)nc(-|$)|non-?commercial|personal-?use|personal|noncom", n):
         return BLOCKED, "Non-commercial or personal-use license. Do not sell prints of this file."
 
+    if re.search(r"exclusive-license|not-for-commercial|no-commercial|commercial-use.*prohibited|commercial-use.*not-allowed", n):
+        return BLOCKED, "Platform-exclusive or explicitly no-commercial terms. Do not sell prints of this file."
+
     if re.search(r"standard-digital-file|sdfl|all-rights-reserved|editorial", n):
         return BLOCKED, "Standard/personal platform license. Commercial use needs the creator's separate license."
 
